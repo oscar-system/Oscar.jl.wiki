@@ -8,10 +8,14 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
    - Max Horn
 - [Hecke.jl](https://github.com/oscar-system/Hecke.jl)
    - Claus Fieker, Tommy Hofmann
+- [HomalgProject.jl](https://github.com/oscar-system/HomalgProject.jl)
+   - Mohamed Barakat
 - [LoadFlint.jl](https://github.com/oscar-system/LoadFlint.jl)
    - Claus Fieker
 - [Nemo.jl](https://github.com/Nemocas/Nemo.jl)
    - Bill Hart
+- [OscarPolytope.jl](https://github.com/oscar-system/OscarPolytope.jl)
+   - ???
 - [Polymake.jl](https://github.com/oscar-system/Polymake.jl)
    - Michael Joswig
 - [Singular.jl](https://github.com/oscar-system/Singular.jl)
