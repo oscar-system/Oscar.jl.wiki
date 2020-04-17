@@ -14,6 +14,8 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
    - Reimer Behrends
 - [LoadFlint.jl](https://github.com/oscar-system/LoadFlint.jl)
    - Claus Fieker
+- Mailing lists
+   - Hans Schönemann
 - [Nemo.jl](https://github.com/Nemocas/Nemo.jl)
    - Bill Hart
 - [OscarPolytope.jl](https://github.com/oscar-system/OscarPolytope.jl)
