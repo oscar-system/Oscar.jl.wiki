@@ -3,7 +3,7 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
 - [Oscar.jl](https://github.com/oscar-system/Oscar.jl)
    - Claus Fieker, Max Horn
 - [AbstractAlgebra.jl](https://github.com/Nemocas/AbstractAlgebra.jl)
-   - ???
+   - William Hart, Tommy Hofmann
 - [Gap.jl](https://github.com/oscar-system/GAP.jl): 
    - Max Horn, Thomas Breuer
 - [Hecke.jl](https://github.com/thofma/Hecke.jl)
@@ -23,8 +23,10 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
 - [Polymake.jl](https://github.com/oscar-system/Polymake.jl)
    - ??? Michael Joswig?
 - [Singular.jl](https://github.com/oscar-system/Singular.jl)
-   - ??? Hans Schönemann
+   - Hans Schönemann, William Hart
 - [SingularBuilder](https://github.com/oscar-system/SingularBuilder)
-   - ??? Hans Schönemann
+   - Hans Schönemann, William Hart
+- [SingularInterpreter.jl](https://github.com/tthsqe12/SingularInterpreter)
+   - Daniel Schultz
 - [Website](https://github.com/oscar-system/oscar-website)
    - Rafael Fourquet
