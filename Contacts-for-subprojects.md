@@ -6,7 +6,7 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
    - ???
 - [Gap.jl](https://github.com/oscar-system/GAP.jl): 
    - Max Horn, Thomas Breuer
-- [Hecke.jl](https://github.com/oscar-system/Hecke.jl)
+- [Hecke.jl](https://github.com/thofma/Hecke.jl)
    - Claus Fieker, Tommy Hofmann
 - [HomalgProject.jl](https://github.com/oscar-system/HomalgProject.jl)
    - Mohamed Barakat
