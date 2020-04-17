@@ -17,10 +17,10 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
 - [OscarPolytope.jl](https://github.com/oscar-system/OscarPolytope.jl)
    - ???
 - [Polymake.jl](https://github.com/oscar-system/Polymake.jl)
-   - Michael Joswig
+   - ??? Michael Joswig?
 - [Singular.jl](https://github.com/oscar-system/Singular.jl)
-   - Hans Schönemann
+   - ??? Hans Schönemann
 - [SingularBuilder](https://github.com/oscar-system/SingularBuilder)
-   - Hans Schönemann
+   - ??? Hans Schönemann
 - [Website](https://github.com/oscar-system/oscar-website)
-    - [Rafael Fourquet](https://github.com/rfourquet)
+   - Rafael Fourquet
