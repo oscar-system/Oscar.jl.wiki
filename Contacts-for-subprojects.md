@@ -5,11 +5,13 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
 - [AbstractAlgebra.jl](https://github.com/Nemocas/AbstractAlgebra.jl)
    - ???
 - [Gap.jl](https://github.com/oscar-system/GAP.jl): 
-   - Max Horn
+   - Max Horn, Thomas Breuer
 - [Hecke.jl](https://github.com/oscar-system/Hecke.jl)
    - Claus Fieker, Tommy Hofmann
 - [HomalgProject.jl](https://github.com/oscar-system/HomalgProject.jl)
    - Mohamed Barakat
+- [Jenkins CI](https://oscarci.mathematik.uni-kl.de), [CI Dashboard](https://oscar-system.github.io/oscar-ci-status/)
+   - Reimer Behrends
 - [LoadFlint.jl](https://github.com/oscar-system/LoadFlint.jl)
    - Claus Fieker
 - [Nemo.jl](https://github.com/Nemocas/Nemo.jl)
