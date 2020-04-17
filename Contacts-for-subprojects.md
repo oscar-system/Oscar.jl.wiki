@@ -22,4 +22,5 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
    - Hans Schönemann
 - [SingularBuilder](https://github.com/oscar-system/SingularBuilder)
    - Hans Schönemann
-
+- [Website](https://github.com/oscar-system/oscar-website)
+    - [Rafael Fourquet](https://github.com/rfourquet)
