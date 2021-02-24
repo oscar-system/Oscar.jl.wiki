@@ -1,32 +1,29 @@
 A list of Oscar subprojects, and whom to contact in case of issues or questions. Of course one can also always use the respective issue tracker; or email the oscar-dev mailing list.
 
 - [Oscar.jl](https://github.com/oscar-system/Oscar.jl)
-   - Claus Fieker, Max Horn
+   - Claus Fieker @fieker, Max Horn @fingolfin
 - [AbstractAlgebra.jl](https://github.com/Nemocas/AbstractAlgebra.jl)
-   - Bill Hart, Tommy Hofmann
-- [Gap.jl](https://github.com/oscar-system/GAP.jl): 
-   - Max Horn, Thomas Breuer
+   - Bill Hart @wbhart, Tommy Hofmann @thofma
+- [GAP.jl](https://github.com/oscar-system/GAP.jl): 
+   - Max Horn @fingolfin, Thomas Breuer @ThomasBreuer 
 - [Hecke.jl](https://github.com/thofma/Hecke.jl)
-   - Claus Fieker, Tommy Hofmann
+   - Claus Fieker @fieker, Tommy Hofmann @thofma
 - [HomalgProject.jl](https://github.com/oscar-system/HomalgProject.jl)
-   - Mohamed Barakat
+   - Mohamed Barakat @mohamed-barakat
 - [Jenkins CI](https://oscarci.mathematik.uni-kl.de), [CI Dashboard](https://oscar-system.github.io/oscar-ci-status/)
-   - Reimer Behrends
+   - unmaintained
 - [LoadFlint.jl](https://github.com/oscar-system/LoadFlint.jl)
-   - Claus Fieker
+   - Tommy Hofmann @thofma, ...
 - Mailing lists
-   - Hans Schönemann
+   - Hans Schönemann @hannes14
 - [Nemo.jl](https://github.com/Nemocas/Nemo.jl)
-   - Bill Hart
-- [OscarPolytope.jl](https://github.com/oscar-system/OscarPolytope.jl)
-   - ???
+   - Bill Hart @wbhart
 - [Polymake.jl](https://github.com/oscar-system/Polymake.jl)
-   - ??? Michael Joswig?
+   - Benjamin Lorenz @benlorenz
 - [Singular.jl](https://github.com/oscar-system/Singular.jl)
-   - Hans Schönemann, Bill Hart
-- [SingularBuilder](https://github.com/oscar-system/SingularBuilder)
-   - Hans Schönemann, Bill Hart
+   - Hans Schönemann @hannes14, Daniel Schultz @tthsqe12
 - [SingularInterpreter.jl](https://github.com/tthsqe12/SingularInterpreter)
-   - Daniel Schultz
+   - Daniel Schultz @tthsqe12
 - [Website](https://github.com/oscar-system/oscar-website)
-   - Rafael Fourquet
+   - Rafael Fourquet @rfourquet
+- the various JLLs... TODO expand this
