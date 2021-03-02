@@ -19,7 +19,7 @@ A list of Oscar subprojects, and whom to contact in case of issues or questions.
 - [Nemo.jl](https://github.com/Nemocas/Nemo.jl)
    - Bill Hart @wbhart
 - [Polymake.jl](https://github.com/oscar-system/Polymake.jl)
-   - Benjamin Lorenz @benlorenz
+   - Benjamin Lorenz @benlorenz, Alexej Jordan @alexej-jordan, Lars Kastner @lkastner
 - [Singular.jl](https://github.com/oscar-system/Singular.jl)
    - Hans Schönemann @hannes14, Daniel Schultz @tthsqe12
 - [SingularInterpreter.jl](https://github.com/tthsqe12/SingularInterpreter)
