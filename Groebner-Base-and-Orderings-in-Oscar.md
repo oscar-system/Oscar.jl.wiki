@@ -13,6 +13,7 @@
 * Jordi Welp
 * Christian Eder (Remote)
 * Julien Schanz
+* Wolfram Decker
 * Claus Fieker
 * William Hart
 * ~~Coronavirus~~ (*)
