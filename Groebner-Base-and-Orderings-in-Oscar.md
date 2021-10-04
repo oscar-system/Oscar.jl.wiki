@@ -12,6 +12,7 @@
 * Rafael Mohr (Remote)
 * Jordi Welp
 * Christian Eder (Remote)
+* Julien Schanz
 * Claus Fieker
 * William Hart
 * ~~Coronavirus~~ (*)
@@ -36,3 +37,7 @@
 ## Progress
 
  * Matthias has written some documentation on existing code and the implementations that we wish to have in the following [branch](https://github.com/HechtiDerLachs/Oscar.jl/tree/Local_rings_and_space_germs) of a fork of Oscar. This is also thought for documenting our discussions on the topic. Anne will contribute some more things on the implementation of various space germs.
+
+* Bill and Hans implemented module orderings at the Oscar level (yet to be tied to Singular).
+
+* Dan and Julien implemented the Free Associative Algebra and basic arithmetic in Oscar and started documentation thereof.
