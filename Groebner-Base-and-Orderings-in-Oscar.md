@@ -4,10 +4,10 @@
 
 ## Participants
 
-* Anne Freubis-Kreuger
+* Anne Frühbis-Kreuger
 * Matthias Zach
 * Janko Boehm
-* Hans Schoenemann
+* Hans Schönemann
 * Dan Schultz
 * Rafael Mohr (Remote)
 * Jordi Welp
