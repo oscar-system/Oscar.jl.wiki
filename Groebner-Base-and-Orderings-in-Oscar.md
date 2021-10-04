@@ -11,7 +11,7 @@
 * Dan Schultz
 * Rafael Mohr (Remote)
 * Jordi Welp
-* Christian Eder
+* Christian Eder (Remote)
 * Claus Fieker
 * William Hart
 * ~~Coronavirus~~ (*)
