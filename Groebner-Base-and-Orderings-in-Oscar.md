@@ -13,7 +13,7 @@
 * Jordi Welp
 * Claus Fieker
 * William Hart
-* ~~Coronavirus~~
+* ~~Coronavirus~~ (*)
 
 ## Topics
 
@@ -24,3 +24,5 @@
 5. LibSing library interface
 6. Groebner Bases examples database
 7. Short presentations on Groebner basis applications/algorithms by participants (Wednesday)
+
+(*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
