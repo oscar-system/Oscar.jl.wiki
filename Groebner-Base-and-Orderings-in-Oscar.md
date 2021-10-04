@@ -25,8 +25,9 @@
 6. Groebner Bases examples database
 7. Short presentations on Groebner basis applications/algorithms by participants (Wednesday)
 
-## Module orderings : TODO list
+## PolynomialRing/Module orderings : TODO list
 
 * Sanity check ModuleOrdering and MonomialOrdering constructors for rank/#gens
+* Add test cases for poly ring orderings that are NOT specified by a symbol 
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
