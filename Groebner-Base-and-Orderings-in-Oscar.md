@@ -32,7 +32,8 @@
 
 * Sanity check ModuleOrdering and MonomialOrdering constructors for rank/#gens
 * Add test cases for poly ring orderings that are NOT specified by a symbol
-* add more orderings to singular function in Oscar.jl/src/Rings/mpoly.jl
+* add more orderings to singular function in Oscar.jl/src/Rings/mpoly.j
+* add weight vector
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
