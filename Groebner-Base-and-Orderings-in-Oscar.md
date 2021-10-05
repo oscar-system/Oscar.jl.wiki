@@ -35,6 +35,7 @@
 * add weight vectors
 * add singular_assure for modules
 * add std for modules
+* implement leading_ideal for orderings that are NOT specified by a symbol
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
