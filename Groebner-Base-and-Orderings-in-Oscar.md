@@ -39,6 +39,14 @@
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
+## Noncommutative Groebner bases: TODO list
+
+* implement the computation of partial Groebner bases in an updatable way, i.e. if the Groebner basis has been computed up to degree 3 and you need it up to degree 4, the already known elements should be reused.
+* implement ideals in free associative algebras
+* implement quotients of free associative algebras by ideals
+* can it be useful to make ideals updatable? i.e. given an ideal where I know part of the Groebner basis and I want to add a new relation to the ideal, can I save computation time by reusing the known Groebner basis?
+
+
 ## Progress
 
  * Matthias has written some documentation on existing code and the implementations that we wish to have in the following [branch](https://github.com/HechtiDerLachs/Oscar.jl/tree/Local_rings_and_space_germs) of a fork of Oscar. This is also thought for documenting our discussions on the topic. Anne will contribute some more things on the implementation of various space germs.
