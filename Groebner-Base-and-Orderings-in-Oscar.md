@@ -42,3 +42,8 @@
 * Bill and Hans implemented module orderings at the Oscar level (yet to be tied to Singular).
 
 * Dan and Julien implemented the Free Associative Algebra and basic arithmetic in Oscar and started documentation thereof.
+
+## Open questions that we need to discuss
+
+ * Will there be a construction of fraction fields for rings without gcd? Dan says yes. 
+ * Related to that: Do we want to implement localizations of quotient rings directly? Or do we want to factor the implementation through localizations of free polynomial rings, localizations of ideals and subsequent quotients?
