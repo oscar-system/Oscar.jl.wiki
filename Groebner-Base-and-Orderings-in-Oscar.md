@@ -30,10 +30,9 @@
 
 ## PolynomialRing/Module orderings : TODO list
 
-* Sanity check ModuleOrdering and MonomialOrdering constructors for rank/#gens
 * Add test cases for poly ring orderings that are NOT specified by a symbol
-* add more orderings to singular function in Oscar.jl/src/Rings/mpoly.j
-* add weight vector
+* ~~add more orderings to singular function in Oscar.jl/src/Rings/mpoly.j~~
+* add weight vectors
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
@@ -41,7 +40,7 @@
 
  * Matthias has written some documentation on existing code and the implementations that we wish to have in the following [branch](https://github.com/HechtiDerLachs/Oscar.jl/tree/Local_rings_and_space_germs) of a fork of Oscar. This is also thought for documenting our discussions on the topic. Anne will contribute some more things on the implementation of various space germs.
 
-* Bill and Hans implemented module orderings at the Oscar level (yet to be tied to Singular).
+* Bill and Hans implemented module orderings at the Oscar level.
 
 * Dan and Julien implemented the Free Associative Algebra and basic arithmetic in Oscar and started documentation thereof.
 
