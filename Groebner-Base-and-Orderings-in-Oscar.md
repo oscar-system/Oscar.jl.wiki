@@ -33,6 +33,8 @@
 * Add test cases for poly ring orderings that are NOT specified by a symbol
 * ~~add more orderings to singular function in Oscar.jl/src/Rings/mpoly.j~~
 * add weight vectors
+* add singular_assure for modules
+* add std for modules
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
