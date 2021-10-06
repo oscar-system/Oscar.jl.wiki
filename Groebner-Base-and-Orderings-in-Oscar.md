@@ -56,9 +56,12 @@
 * Dan and Julien implemented the Free Associative Algebra and basic arithmetic in Oscar and started documentation thereof.
 
 * Matthias has sketched the beginning of a framework on localizations of (free polynomial) rings on multiplicatively closed sets 
-in the file [mpoly-localizations.jl](https://github.com/HechtiDerLachs/Oscar.jl/blob/Local_rings_and_space_germs/src/Rings/mpoly-localizations.jl). Probably, the previous implementations due to Raul can be ported to such a more general framework.
+  in the file [mpoly-localizations.jl](https://github.com/HechtiDerLachs/Oscar.jl/blob/Local_rings_and_space_germs/src/Rings/mpoly-localizations.jl). Probably, the previous implementations due to Raul can be ported to such a more general framework.
+
+* Anne has sketched the beginning of a framework for space germs, built on top of the localization at complements of maximal/prime ideals.
+  For the first parts thereof, see Matthias [branch](https://github.com/HechtiDerLachs/Oscar.jl/tree/Local_rings_and_space_germs). 
 
 ## Open questions that we need to discuss
 
  * Will there be a construction of fraction fields for rings without gcd? Dan says yes. 
- * Related to that: Do we want to implement localizations of quotient rings directly? Or do we want to factor the implementation through localizations of free polynomial rings, localizations of ideals and subsequent quotients?
+ * Related to that: Do we want to implement localizations of quotient rings directly? Or do we want to factor the implementation through localizations of free polynomial rings, localizations of ideals and subsequent quotients? Current answer: Internally, we want to factor through localization and subsequent quotient, but we plan to provide not just factorrings of localizations (according to the internal implementation), but also localizations of quotient rings (reducing to the internal implementation as localization commutes with forming a factor ring).
