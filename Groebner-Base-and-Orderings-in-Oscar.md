@@ -36,6 +36,7 @@
 * add singular_assure for modules
 * add std for modules
 * implement leading_ideal for orderings that are NOT specified by a symbol
+* make the function weights accept new orderings
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
