@@ -35,10 +35,11 @@
 * ~~add weight vectors~~
 * ~~add module orderings (combined with monomial orderings via concatenation)~~
 * ~~add documentation for monomial orderings (incl. block and weighted orderings)~~
+* ~~Fix _isless functions for weighted orderings (for sorting MPolys with specified ordering)~~
 * add documentation for module orderings
-* add singular_assure for modules
-* add std for modules
-* implement leading_ideal for orderings that are NOT specified by a symbol
+* add singular_assure for modules (Janko + student)
+* add std for modules (Janko + student)
+* implement leading_ideal, etc. for orderings that are NOT specified by a symbol
 * make the function weights accept new orderings
 * print module orderings better
 
