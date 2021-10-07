@@ -31,8 +31,11 @@
 ## PolynomialRing/Module orderings : TODO list
 
 * Add test cases for poly ring orderings that are NOT specified by a symbol
-* ~~add more orderings to singular function in Oscar.jl/src/Rings/mpoly.j~~
+* ~~add missing monomial orderings~~
 * ~~add weight vectors~~
+* ~~add module orderings (combined with monomial orderings via concatenation)~~
+* ~~add documentation for monomial orderings (incl. block and weighted orderings)~~
+* add documentation for module orderings
 * add singular_assure for modules
 * add std for modules
 * implement leading_ideal for orderings that are NOT specified by a symbol
