@@ -41,7 +41,7 @@
 * add std for modules (Janko + student are working on this)
 * implement leading_ideal, etc. for orderings that are NOT specified by a symbol
 * make the function weights accept new orderings
-* print module orderings better
+* ~~print module orderings better~~
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
