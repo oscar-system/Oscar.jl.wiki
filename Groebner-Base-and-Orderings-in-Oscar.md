@@ -32,7 +32,7 @@
 
 * Add test cases for poly ring orderings that are NOT specified by a symbol
 * ~~add more orderings to singular function in Oscar.jl/src/Rings/mpoly.j~~
-* add weight vectors
+* ~~add weight vectors~~
 * add singular_assure for modules
 * add std for modules
 * implement leading_ideal for orderings that are NOT specified by a symbol
