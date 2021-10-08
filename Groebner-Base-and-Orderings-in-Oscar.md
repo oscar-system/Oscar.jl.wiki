@@ -48,10 +48,11 @@
 
 ## Noncommutative Groebner bases: TODO list
 
-* implement the computation of partial Groebner bases in an updatable way, i.e. if the Groebner basis has been computed up to degree 3 and you need it up to degree 4, the already known elements should be reused.
+* ~~implement the computation of partial Groebner bases in an updatable way, i.e. if the Groebner basis has been computed up to degree 3 and you need it up to degree 4, the already known elements should be reused.~~
+* make the Groebner basis computation more efficient
 * implement ideals in free associative algebras
 * implement quotients of free associative algebras by ideals
-* can it be useful to make ideals updatable? i.e. given an ideal where I know part of the Groebner basis and I want to add a new relation to the ideal, can I save computation time by reusing the known Groebner basis?
+* can it be useful to make ideals updatable? i.e. given an ideal where I know part of the Groebner basis and I want to add a new relation to the ideal, can I save computation time by reusing the known Groebner basis? 
 
 
 ## Progress
