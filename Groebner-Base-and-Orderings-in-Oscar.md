@@ -39,6 +39,7 @@
 * ~~add documentation for module orderings~~
 * add singular_assure for modules (Janko + student are working on this)
 * add std for modules (Janko + student are working on this)
+* Groebner basis for ideals use new orderings
 * implement leading_ideal, etc. for orderings that are NOT specified by a symbol
 * make the function weights accept new orderings
 * ~~print module orderings better~~
