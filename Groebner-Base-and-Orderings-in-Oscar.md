@@ -57,7 +57,7 @@
 
  * Matthias has written some documentation on existing code and the implementations that we wish to have in the following [branch](https://github.com/HechtiDerLachs/Oscar.jl/tree/Local_rings_and_space_germs) of a fork of Oscar. This is also thought for documenting our discussions on the topic. Anne will contribute some more things on the implementation of various space germs.
 
-* Bill and Hans implemented module orderings at the Oscar level.
+* Bill and Hans implemented module orderings at the Oscar level, see [this pull request](https://github.com/oscar-system/Oscar.jl/pull/723).
 
 * Dan and Julien implemented the Free Associative Algebra and basic arithmetic in Oscar and started documentation thereof.
 
