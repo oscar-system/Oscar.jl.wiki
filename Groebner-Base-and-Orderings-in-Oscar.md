@@ -63,6 +63,8 @@
 
 * Dan and Julien implemented the Free Associative Algebra and basic arithmetic in Oscar and started documentation thereof.
 
+* Basic Groebner basis computation in Free Associative Algebras works via a simple Buchberger Algorithm
+
 * Matthias has sketched the beginning of a framework on localizations of (free polynomial) rings on multiplicatively closed sets 
   in the file [mpoly-localizations.jl](https://github.com/HechtiDerLachs/Oscar.jl/blob/Local_rings_and_space_germs/src/Rings/mpoly-localizations.jl). Probably, the previous implementations due to Raul can be ported to such a more general framework.
 
