@@ -76,4 +76,4 @@
 ## Open questions that we need to discuss
 
  * Will there be a construction of fraction fields for rings without gcd? Dan says yes. 
- * Related to that: Do we want to implement localizations of quotient rings directly? Or do we want to factor the implementation through localizations of free polynomial rings, localizations of ideals and subsequent quotients? Current answer: Internally, we want to factor through localization and subsequent quotient, but we plan to provide not just factorrings of localizations (according to the internal implementation), but also localizations of quotient rings (reducing to the internal implementation as localization commutes with forming a factor ring).
+ * How do we wish to handle the caching of Groebner basis, in particular in local(ized) rings? Do we want to store any standard basis ever computed for a specific ordering `ord` in a dictionary with index `ord`? 
