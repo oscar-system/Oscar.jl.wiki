@@ -77,3 +77,27 @@
 
  * Will there be a construction of fraction fields for rings without gcd? Dan says yes. 
  * How do we wish to handle the caching of Groebner basis, in particular in local(ized) rings? Do we want to store any standard basis ever computed for a specific ordering `ord` in a dictionary with index `ord`? 
+
+## How the groebner basis functionality should be designed
+
+The general syntax should be:
+`groebner_basis(I::MPolyIdeal, ord::AbsGenOrdering) -> GroebnerBasisObject`
+where GroebnerBasisObject 
+* stores the ordering 
+* when printed, does this with the respective ordering.
+* ~~provides an explicit list of polynomials with which one can perform reduction.~~
+
+Reduction should happen internally, for instance in a function 
+`normal_form( f::MPolyElem, gb::GroebnerBasisObject)` 
+If the groebner basis was computed using Singular, then this would proceed as follows:
+* convert f to a Singular polynomial;
+* perform the reduction;
+* convert the result back to the Oscar side.
+If some other algorithm is used, it might not be necessary to have such conversions. 
+
+Any ideal I can then store Groebner bases that have been computed for different orderings. 
+This should be done using a dictionary with the orderings as keys. 
+
+### Remarks:
+* a polynomial itself does *not* have an ordering! Even though there might be a minimal performance improvement, this is not worth the work necessary for implementation. 
+* the old version of `groebner_basis(I::Ideal, ord::Symbol)` will be preserved. To make it easier for the users. 
