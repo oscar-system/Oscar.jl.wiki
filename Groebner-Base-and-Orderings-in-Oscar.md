@@ -56,6 +56,15 @@
 * implement quotients of free associative algebras by ideals
 * can it be useful to make ideals updatable? i.e. given an ideal where I know part of the Groebner basis and I want to add a new relation to the ideal, can I save computation time by reusing the known Groebner basis? 
 
+## Localizations and local rings: TODO list
+
+All progress can be found in this [branch](https://github.com/HechtiDerLachs/Oscar.jl/tree/Local_rings_and_space_germs).
+
+* ~~Set up a general framework for localizations of (multivariate polynomial) rings;~~
+* ~~Provide a concrete instance for localizations of polynomial rings at maximal ideals from geometric points,~~ port the functionality from Raul's previous implementation;
+* ~~Provide a concrete instance for localizations at prime ideals,~~ implement the GRAAL algorithms for these.
+* Provide a concrete instance for localizations at powers of a specific element.
+* Implement all of the above for quotient rings/affine algebras.
 
 ## Progress
 
