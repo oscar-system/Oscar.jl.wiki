@@ -39,11 +39,12 @@
 * ~~add documentation for module orderings~~
 * add singular_assure for modules (Janko + student are working on this)
 * add std for modules (Janko + student are working on this)
-* Groebner basis for ideals use new orderings
+* ~~Groebner basis for ideals use new orderings~~
+* groebner_basis_with_transform/transformation_matrix use new ordering types
 * implement leading_ideal, etc. for orderings that are NOT specified by a symbol
 * ~~make the function weights accept new orderings~~
 * ~~add Block matrices to AbstractAlgebra~~
-* add weight matrices for block orderings
+* ~~add weight matrices for block orderings~~
 * ~~print module orderings better~~
 * cache Groebner bases
 * Groebner basis type
