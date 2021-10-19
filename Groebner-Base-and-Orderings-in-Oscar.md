@@ -45,6 +45,7 @@
 * ~~add Block matrices to AbstractAlgebra~~
 * add weight matrices for block orderings
 * ~~print module orderings better~~
+* cache Groebner bases
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
