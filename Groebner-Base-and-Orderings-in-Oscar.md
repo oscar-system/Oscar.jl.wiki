@@ -37,17 +37,20 @@
 * ~~add documentation for monomial orderings (incl. block and weighted orderings)~~
 * ~~Fix _isless functions for weighted orderings (for sorting MPolys with specified ordering)~~
 * ~~add documentation for module orderings~~
-* add singular_assure for modules (Janko + student are working on this)
-* add std for modules (Janko + student are working on this)
 * ~~Groebner basis for ideals use new orderings~~
-* groebner_basis_with_transform/transformation_matrix use new ordering types
-* implement leading_ideal, etc. for orderings that are NOT specified by a symbol
+* ~~groebner_basis_with_transform/transformation_matrix use new ordering types~~
+* ~~implement leading_ideal, etc. for orderings that are NOT specified by a symbol~~
 * ~~make the function weights accept new orderings~~
 * ~~add Block matrices to AbstractAlgebra~~
 * ~~add weight matrices for block orderings~~
 * ~~print module orderings better~~
+* ~~singular_assure/groebner_assure with orderings~~
+
+## Caching of Groebner bases : TODO list
 * cache Groebner bases
 * Groebner basis type
+
+## Modules
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
