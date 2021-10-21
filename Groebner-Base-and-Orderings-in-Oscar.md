@@ -50,7 +50,9 @@
 * cache Groebner bases
 * Groebner basis type
 
-## Modules
+## Modules (Janko + student)
+* add singular_assure for modules
+* add std for modules
 
 (*) We will use the [TU Kaiserslautern Intake](https://kontaktverfolgung.uni-kl.de/) to register all participants when they arrive/depart, for contact tracing. 
 
