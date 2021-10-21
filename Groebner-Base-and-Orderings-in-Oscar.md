@@ -45,6 +45,8 @@
 * ~~add weight matrices for block orderings~~
 * ~~print module orderings better~~
 * ~~singular_assure/groebner_assure with orderings~~
+* version of groebner_assure in ModStdQ that takes ordering
+* allow BiPolyArray constructor to take an ordering
 
 ## Caching of Groebner bases : TODO list
 * cache Groebner bases
