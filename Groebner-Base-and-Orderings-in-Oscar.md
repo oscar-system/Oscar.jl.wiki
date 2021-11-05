@@ -50,9 +50,8 @@
 * Raise exception on functions expect an ordering that get a partial ordering (full rank matrix), cache rank_check
 * Test matrix orderings, e.g. Oscar.Orderings.ordering([x1, x2], matrix(ZZ, [1 2; 3 4]))
 * fix bug that causes tests to currently fail
-* add versions of additional functions that take an ordering object
+* add versions of leading_term, leading_coefficient, leading_monomial that take an ordering object
 * make strings in Singular.jl for orderings same as in Oscar, e.g. :negwdegrevlex instead of :negweightedrevlex
-
 
 ## Caching of Groebner bases : TODO list
 * cache Groebner bases
