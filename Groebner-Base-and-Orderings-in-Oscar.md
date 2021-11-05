@@ -30,7 +30,7 @@
 
 ## PolynomialRing/Module orderings : TODO list
 
-* Add test cases for poly ring orderings that are NOT specified by a symbol
+* ~~Add test cases for poly ring orderings that are NOT specified by a symbol~~
 * ~~add missing monomial orderings~~
 * ~~add weight vectors~~
 * ~~add module orderings (combined with monomial orderings via concatenation)~~
