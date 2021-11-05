@@ -51,6 +51,7 @@
 * Test matrix orderings, e.g. Oscar.Orderings.ordering([x1, x2], matrix(ZZ, [1 2; 3 4]))
 * fix bug that causes tests to currently fail
 * add versions of additional functions that take an ordering object
+* make strings in Singular.jl for orderings same as in Oscar, e.g. :negwdegrevlex instead of :negweightedrevlex
 
 
 ## Caching of Groebner bases : TODO list
