@@ -47,6 +47,11 @@
 * ~~singular_assure/groebner_assure with orderings~~
 * version of groebner_assure in ModStdQ that takes ordering
 * allow BiPolyArray constructor to take an ordering
+* Raise exception on functions expect an ordering that get a partial ordering (full rank matrix), cache rank_check
+* Test matrix orderings, e.g. Oscar.Orderings.ordering([x1, x2], matrix(ZZ, [1 2; 3 4]))
+* fix bug that causes tests to currently fail
+* add versions of additional functions that take an ordering object
+
 
 ## Caching of Groebner bases : TODO list
 * cache Groebner bases
