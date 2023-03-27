@@ -230,7 +230,7 @@ export LC_CTYPE=C
 export LC_ALL=C
 
 # AbstractAlgbera constructors
-git ls-files | xargs gsed -i \
+git ls-files | xargs sed -i \
 -e "s;\bMatrixSpace\b;matrix_space;g" \
 -e "s;\bPolynomialRing\b;polynomial_ring;g" \
 -e "s;\bPowerSeriesRing\b;power_series_ring;g" \
@@ -242,8 +242,8 @@ git ls-files | xargs gsed -i \
 -e "s;\bNumberField\b;number_field;g" \
 
 # AbstractAlgbera types
-#git ls-files | xargs gsed -i  "s;PolyElem;PolyRingElem;g"
-git ls-files | xargs gsed -i \
+#git ls-files | xargs sed -i  "s;PolyElem;PolyRingElem;g"
+git ls-files | xargs sed -i \
 -e "s;\bUnivPolyRingElem\b;UniversalPolyRingElem;g" \
 -e "s;\bUnivPolyRing\b;UniversalPolyRing;g" \
 -e "s;\bResF\b;ResidueFieldElem;g" \
@@ -252,7 +252,7 @@ git ls-files | xargs gsed -i \
 -e "s;\bResRing\b;ResidueRing;g" \
 -e "s;\bRat\b;RationalFunctionFieldElem;g" \
 
-git ls-files | xargs gsed -i \
+git ls-files | xargs sed -i \
 -e "s;\bAbsSeriesRing\b;AbsPowerSeriesRing;g" \
 -e "s;\bAbsSeriesElem\b;AbsPowerSeriesRingElem;g" \
 -e "s;\bRelSeriesRing\b;RelPowerSeriesRing;g" \
@@ -261,7 +261,7 @@ git ls-files | xargs gsed -i \
 
 
 # Nemo types
-git ls-files | xargs gsed -i \
+git ls-files | xargs sed -i \
 -e "s;\bfmpz\b;ZZRingElem;g" \
 -e "s;\bfmpz_mat\b;ZZMatrix;g" \
 -e "s;\bfmpz_mpoly\b;ZZMPolyRingElem;g" \
@@ -332,7 +332,7 @@ git ls-files | xargs gsed -i \
 -e "s;\bFqNmodPolyRing\b;fqPolyRepPolyRing;g" \
 
 # More Nemo types
-git ls-files | xargs gsed -i \
+git ls-files | xargs sed -i \
 -e "s;\bfmpq_abs_series\b;QQAbsPowerSeriesRingElem;g" \
 -e "s;\bfmpq_rel_series\b;QQRelPowerSeriesRingElem;g" \
 -e "s;\bFmpqAbsSeriesRing\b;QQAbsPowerSeriesRing;g" \
@@ -374,7 +374,7 @@ git ls-files | xargs gsed -i \
 
 
 # Hecke renaming
-git ls-files | xargs gsed -i \
+git ls-files | xargs sed -i \
 -e "s;\bAbsSpace\b;AbstractSpace;g" \
 -e "s;\bAbsSpaceMor\b;AbstractSpaceMor;g" \
 -e "s;\bAbsLat\b;AbstractLat;g" \
@@ -395,7 +395,7 @@ git ls-files | xargs gsed -i \
 
 
 # Oscar types
-git ls-files | xargs gsed -i \
+git ls-files | xargs sed -i \
 -e "s;\bMPolyElem\b;MPolyRingElem;g" \
 -e "s;\bMPolyRing\b;MPolyRing;g" \
 -e "s;\bMPolyElem_dec\b;MPolyDecRingElem;g" \
