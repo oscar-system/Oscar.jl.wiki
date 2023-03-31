@@ -225,12 +225,25 @@ The following shell script can be used to help convert a package to the new name
 ```sh
 #!/bin/sh
 #
+
+# some settings that avoid weirdness in sed when it tries to
+# adapt to your locale (e.g. if your system uses German as system language)
 export LANG=C
 export LC_CTYPE=C
 export LC_ALL=C
 
-# AbstractAlgbera constructors
-git ls-files | xargs sed -i \
+# Files to modify (default uses all files known to git,
+# but obviously you can modify it)
+FILES=$(git ls-files)
+
+# on macOS, you may need to change the following
+SED_I="sed -i"
+#SED_I="gsed -i"
+#SED_I="sed -i ''"
+
+
+# AbstractAlgebra constructors
+$SED_I \
 -e "s;\bMatrixSpace\b;matrix_space;g" \
 -e "s;\bPolynomialRing\b;polynomial_ring;g" \
 -e "s;\bPowerSeriesRing\b;power_series_ring;g" \
@@ -240,10 +253,11 @@ git ls-files | xargs sed -i \
 -e "s;\bResidueRing\b;residue_ring;g" \
 -e "s;\bResidueField\b;residue_field;g" \
 -e "s;\bNumberField\b;number_field;g" \
+$FILES
 
 # AbstractAlgbera types
-#git ls-files | xargs sed -i  "s;PolyElem;PolyRingElem;g"
-git ls-files | xargs sed -i \
+#$SED_I  "s;PolyElem;PolyRingElem;g"
+$SED_I \
 -e "s;\bUnivPolyRingElem\b;UniversalPolyRingElem;g" \
 -e "s;\bUnivPolyRing\b;UniversalPolyRing;g" \
 -e "s;\bResF\b;ResidueFieldElem;g" \
@@ -251,17 +265,19 @@ git ls-files | xargs sed -i \
 -e "s;\bRes\b;ResidueRingElem;g" \
 -e "s;\bResRing\b;ResidueRing;g" \
 -e "s;\bRat\b;RationalFunctionFieldElem;g" \
+$FILES
 
-git ls-files | xargs sed -i \
+$SED_I \
 -e "s;\bAbsSeriesRing\b;AbsPowerSeriesRing;g" \
 -e "s;\bAbsSeriesElem\b;AbsPowerSeriesRingElem;g" \
 -e "s;\bRelSeriesRing\b;RelPowerSeriesRing;g" \
 -e "s;\bRelSeriesElem\b;RelPowerSeriesRingElem;g" \
 -e "s;\bFreeAssociativeAlgebra\b;free_associative_algebra;g" \
+$FILES
 
 
 # Nemo types
-git ls-files | xargs sed -i \
+$SED_I \
 -e "s;\bfmpz\b;ZZRingElem;g" \
 -e "s;\bfmpz_mat\b;ZZMatrix;g" \
 -e "s;\bfmpz_mpoly\b;ZZMPolyRingElem;g" \
@@ -314,7 +330,6 @@ git ls-files | xargs sed -i \
 -e "s;\bFqDefaultFiniteField\b;FqField;g" \
 -e "s;\bFqDefaultMatSpace\b;FqMatrixSpace;g" \
 -e "s;\bFqDefaultMPolyRing\b;FqMPolyRing;g" \
--e "s;\bFqPolyRing\b;FqPolyRepPolyRing;g" \
 -e "s;\bFqDefaultPolyRing\b;FqPolyRing;g" \
 -e "s;\bGaloisFmpzField\b;FpField;g" \
 -e "s;\bGaloisFmpzMatSpace\b;FpMatrixSpace;g" \
@@ -330,9 +345,14 @@ git ls-files | xargs sed -i \
 -e "s;\bFqNmodMatSpace\b;fqPolyRepMatrixSpace;g" \
 -e "s;\bFqNmodMPolyRing\b;fqPolyRepMPolyRing;g" \
 -e "s;\bFqNmodPolyRing\b;fqPolyRepPolyRing;g" \
+$FILES
+
+# HACK: deactivated renaming of `FqPolyRing` for now... unfortunately we have a clash there
+#-e "s;\bFqPolyRing\b;FqPolyRepPolyRing;g" \
+
 
 # More Nemo types
-git ls-files | xargs sed -i \
+$SED_I \
 -e "s;\bfmpq_abs_series\b;QQAbsPowerSeriesRingElem;g" \
 -e "s;\bfmpq_rel_series\b;QQRelPowerSeriesRingElem;g" \
 -e "s;\bFmpqAbsSeriesRing\b;QQAbsPowerSeriesRing;g" \
@@ -371,10 +391,11 @@ git ls-files | xargs sed -i \
 -e "s;\bnmod_rel_series\b;zzModRelPowerSeriesRingElem;g" \
 -e "s;\bNmodAbsSeriesRing\b;zzModAbsPowerSeriesRing;g" \
 -e "s;\bNmodRelSeriesRing\b;zzModRelPowerSeriesRing;g" \
+$FILES
 
 
 # Hecke renaming
-git ls-files | xargs sed -i \
+$SED_I \
 -e "s;\bAbsSpace\b;AbstractSpace;g" \
 -e "s;\bAbsSpaceMor\b;AbstractSpaceMor;g" \
 -e "s;\bAbsLat\b;AbstractLat;g" \
@@ -392,10 +413,11 @@ git ls-files | xargs sed -i \
 -e "s;\blocal_genera_hermitian\b;hermitian_local_genera;g" \
 -e "s;\bgenera_quadratic\b;quadratic_genera;g" \
 -e "s;\blocal_genera_quadratic\b;quadratic_local_genera;g" \
+$FILES
 
 
 # Oscar types
-git ls-files | xargs sed -i \
+$SED_I \
 -e "s;\bMPolyElem\b;MPolyRingElem;g" \
 -e "s;\bMPolyRing\b;MPolyRing;g" \
 -e "s;\bMPolyElem_dec\b;MPolyDecRingElem;g" \
@@ -410,6 +432,7 @@ git ls-files | xargs sed -i \
 -e "s;\bSubQuo\b;SubquoModule;g" \
 -e "s;\bSubQuoElem_dec\b;SubquoDecModuleElem;g" \
 -e "s;\bSubQuo_dec\b;SubquoDecModule;g" \
+$FILES
 
 
 echo DONE
